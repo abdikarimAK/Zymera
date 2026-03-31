@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/vite.svg">
+  <title>Zymera - Customer</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="../css/customerStyle.css">
+  <style>
+    /* Inline styles to override blue colors with #00CC99 */
+    .text-blue-700 {
+      color: #00CC99 !important;
+    }
+
+    .text-blue-600 {
+      color: #00CC99 !important;
+    }
+
+    .text-blue-500 {
+      color: #00CC99 !important;
+    }
+
+    .bg-blue-600 {
+      background-color: #00CC99 !important;
+    }
+
+    .bg-blue-700 {
+      background-color: #00BA8A !important;
+    }
+
+    .bg-blue-50 {
+      background-color: rgba(0, 204, 153, 0.1) !important;
+    }
+
+    .hover\:bg-blue-700:hover {
+      background-color: #00BA8A !important;
+    }
+
+    .focus\:ring-blue-500:focus {
+      --tw-ring-color: #00CC99 !important;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+<div id="app" class="w-full min-h-screen flex flex-col md:flex-row relative">
+  <!-- Mobile Header -->
+  <div class="md:hidden bg-white border-b flex items-center justify-between px-4 py-3 fixed top-0 left-0 right-0 z-30">
+    <h1 class="text-xl font-bold" style="color: #00CC99;">Zymera</h1>
+    <button id="mobile-menu-toggle" class="p-2 rounded-md hover:bg-gray-100">
+      <i data-lucide="menu"></i>
+    </button>
+  </div>
+
+  <!-- Mobile spacer to account for fixed header -->
+  <div class="md:hidden h-16"></div>
+
+  <!-- Sidebar -->
+  <div id="sidebar" class="fixed md:sticky top-0 right-0 md:left-0 h-full md:h-screen w-64 bg-white shadow-lg md:shadow-sm transform translate-x-full md:translate-x-0 transition-transform duration-300 ease-in-out z-40 md:z-auto flex flex-col">
+    <div class="p-6 border-b mt-16 md:mt-0">
+      <h1 class="text-2xl font-bold" style="color: #00CC99;">Zymera</h1>
+      <p class="text-sm text-gray-500 mt-1">Luxury Villa Rentals</p>
+    </div>
+    <nav class="flex-1 p-4 overflow-y-auto">
+      <ul id="nav-items" class="space-y-2">
+        <!-- Navigation items will be inserted here by JavaScript -->
+      </ul>
+    </nav>
+    <div class="logout-container p-4 border-t">
+      <button class="w-full flex items-center space-x-3 px-4 py-3 text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">
+        <i data-lucide="log-out" class="text-gray-500"></i>
+        <span class="font-medium">Logout</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Overlay for mobile -->
+  <div id="sidebar-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 md:hidden hidden"></div>
+  <!-- Overlay for mobile -->
+  <div id="sidebar-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 md:hidden hidden"></div>
+
+  <!-- Main Content -->
+  <div id="main-content" class="flex-1 p-4 md:p-8 overflow-auto md:ml-0">
+    <!-- Content will be dynamically injected here -->
+  </div>
+
+  <!-- Modal Container -->
+  <div id="modal-container" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+    <!-- Modal content will be injected here -->
+  </div>
+</div>
+
+<script src="../js/CustomerMockData.js"></script>
+<script src="../js/Customer-app.js"></script>
+<script>
+  // Initialize Lucide icons
+  lucide.createIcons();
+</script>
+</body>
+</html>

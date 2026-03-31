@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zymera - Contact Us</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<!-- Preloader -->
+<div id="preloader">
+  <div class="home-icon">
+    <div class="roof"></div>
+    <div class="walls"></div>
+    <div class="door"></div>
+    <div class="windows">
+      <div class="window"></div>
+      <div class="window"></div>
+    </div>
+  </div>
+  <div id="ctn-preloader" class="ctn-preloader">
+    <div class="animation-preloader">
+      <div class="txt-loading">
+        <span data-text-preloader="Z" class="letters-loading">Z</span>
+        <span data-text-preloader="Y" class="letters-loading">Y</span>
+        <span data-text-preloader="M" class="letters-loading">M</span>
+        <span data-text-preloader="E" class="letters-loading">E</span>
+        <span data-text-preloader="R" class="letters-loading">R</span>
+        <span data-text-preloader="A" class="letters-loading">A</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Page Progress - with provided path -->
+<div class="paginacontainer">
+  <div class="progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.51;"></path>
+    </svg>
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="header-area" id="header">
+    <div class="container">
+      <div class="header-elements">
+        <div class="site-logo">
+          <a href="../index.html">ZYMERA</a>
+        </div>
+        <div class="main-menu">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="property.html">Property</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+            <!--<li><a href="faq.html">Pages</a></li>-->
+            <li><a href="contact.html" class="active">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="btn-area">
+          <a href="Login-Register.html" class="header-btn">Login / Register <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Header -->
+<div class="mobile-header">
+  <div class="mobile-header-elements">
+    <div class="mobile-logo">
+      <a href="../index.html">ZYMERA</a>
+    </div>
+    <div class="mobile-nav-icon">
+      <i class="fa-solid fa-bars-staggered"></i>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Sidebar -->
+<div class="mobile-sidebar">
+  <div class="logosicon-area">
+    <div class="logos">ZYMERA</div>
+    <div class="menu-close">
+      <i class="fa-solid fa-xmark"></i>
+    </div>
+  </div>
+  <div class="mobile-nav">
+    <ul class="mobile-nav-list">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="property.html">Property</a></li>
+      <li><a href="blog.html">Blogs</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+    </ul>
+    <!-- Login Section -->
+    <div class="mobile-login-section">
+      <button class="mobile-login-btn" onclick="handleMobileLogin(event)">
+        Login
+        <span class="login-arrow">→</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Overlay -->
+<div class="mobile-overlay"></div>
+
+<main>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="breadcrumb">
+          <span>Home</span>
+          <i class="fas fa-chevron-right"></i>
+          <span>Contact</span>
+        </div>
+        <h1>Find Your Dream Home With Us</h1>
+        <p>Discover the perfect property that matches your lifestyle and aspirations</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-label">
+            <i class="fas fa-map-marker-alt"></i>
+            <h2>Contact Us</h2>
+          </div>
+          <h3>Get In Touch With Us: Your Real Estate Partner</h3>
+          <p>
+            We are here to assist you with all your real estate needs. Whether
+            you are buying, selling, renting, or investing, our experienced
+            team is ready to provide you with the support and expertise you
+            need.
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="icon-circle">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-text">
+                <p>570 White Mission Apt, Hellerborough</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="icon-circle">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-text">
+                <p>(925) 683-1469</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="icon-circle">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-text">
+                <p>social@zymera.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>Schedule an Appointment</h3>
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" placeholder="First Name">
+              </div>
+              <div class="form-group">
+                <input type="text" placeholder="Last Name">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="email" placeholder="Email">
+              </div>
+              <div class="form-group">
+                <input type="tel" placeholder="Phone">
+              </div>
+            </div>
+            <div class="form-group">
+              <input type="text" placeholder="Subject">
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Message" rows="5"></textarea>
+            </div>
+            <button type="submit" class="submit-btn">
+              Send Now
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>FAQ's</h2>
+        <p>Everything You Need To know</p>
+      </div>
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What are the first steps to buying a home?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer hidden">
+            <p>Pre-qualification is an initial assessment of your income, debt, and credit score to give you an estimate of how much you might be able to borrow. It's a quick and informal process. Pre-approval, on the other hand, is a more thorough evaluation where the lender verifies your financial information and credit history. Pre-approval involves submitting documentation and provides a specific loan amount, which can make you a more attractive buyer to sellers.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How do I find the right real estate agent?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer hidden">
+            <p>Look for agents with experience in your desired area, check reviews and testimonials, interview multiple agents, ask about their communication style and availability, and ensure they understand your needs and budget.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What should I look for when viewing homes?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer hidden">
+            <p>Focus on location, neighborhood, property condition, layout and size, storage space, natural light, noise levels, heating/cooling systems, plumbing, electrical systems, and potential renovation needs.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How do I determine my budget for buying a home?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer hidden">
+            <p>Consider your income, existing debts, credit score, down payment amount, mortgage interest rates, property taxes, insurance costs, HOA fees, maintenance expenses, and leave room for emergencies and lifestyle needs.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is a home inspection and why is it important?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer hidden">
+            <p>A home inspection is a thorough evaluation of a property's condition by a qualified professional. It's important because it identifies potential issues with the structure, systems, and components of the home that may not be visible during a casual viewing.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What are closing costs and how much should I expect to pay?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer hidden">
+            <p>Closing costs are fees associated with finalizing a real estate transaction. They typically range from 2-5% of the purchase price and may include loan origination fees, appraisal fees, title insurance, attorney fees, recording fees, and prepaid items like property taxes and homeowners insurance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-choose-us">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose ZYMERA</h2>
+        <p>We're committed to providing exceptional service and making your real estate journey smooth and successful</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Trusted by Thousands</h3>
+          <p>Over 10,000 satisfied customers have found their perfect home vacation through our platform</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <h3>Award Winning Service</h3>
+          <p>Recognized for excellence in home rental services and customer satisfaction</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Expert Team</h3>
+          <p>Our team of experienced provides personalized guidance throughout your journey</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3>24/7 Support</h3>
+          <p>Round-the-clock assistance to address your queries and concerns</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Our Clients Say</h2>
+        <p>Don't just take our word for it - hear from some of our satisfied clients</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"ZYMERA made my first home rental experience incredibly smooth. Their expert guidance and attention to detail exceeded my expectations."</p>
+          <div class="testimonial-author">
+            <div class="author-name">Sarah Johnson</div>
+            <div class="author-role">First-Time Renter</div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"As an investor, I appreciate their market insights and professional approach. They've helped me build a valuable property portfolio."</p>
+          <div class="testimonial-author">
+            <div class="author-name">Michael Chen</div>
+            <div class="author-role">Property Investor</div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Their marketing strategy helped host my property above asking price. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="author-name">Emily Rodriguez</div>
+            <div class="author-role">Home Host</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-about">
+        <div class="footer-logo">ZYMERA</div>
+        <h4>Newsletter Subscription</h4>
+        <p>At Zymera, we are committed to providing exceptional service and support. Whether you are looking buy, sell, or invest in real estate, our team is here help.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter Your Email">
+          <button type="submit" class="btn-primary">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="property.html">Properties</a></li>
+          <li><a href="blog.html">Blog News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="Login-Register.html">My Account</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms & Condition</a></li>
+
+
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact Info</h3>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> <a href="#">570 White Mission Apt. Hellerborough</a></li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:(925)683-1469">(925) 683-1469</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:social@zymera.com">social@zymera.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>© Copyright 2025 Zymera. All rights reserved</p>
+      <ul>
+        <li><a href="terms.html">Terms & Condition</a> |</li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/contact.js"></script>
+</body>
+</html>

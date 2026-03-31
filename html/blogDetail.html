@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zymera - Blog Detail</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/blogDetail.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<!-- Preloader -->
+<div id="preloader">
+  <div class="home-icon">
+    <div class="roof"></div>
+    <div class="walls"></div>
+    <div class="door"></div>
+    <div class="windows">
+      <div class="window"></div>
+      <div class="window"></div>
+    </div>
+  </div>
+  <div id="ctn-preloader" class="ctn-preloader">
+    <div class="animation-preloader">
+      <div class="txt-loading">
+        <span data-text-preloader="Z" class="letters-loading">Z</span>
+        <span data-text-preloader="Y" class="letters-loading">Y</span>
+        <span data-text-preloader="M" class="letters-loading">M</span>
+        <span data-text-preloader="E" class="letters-loading">E</span>
+        <span data-text-preloader="R" class="letters-loading">R</span>
+        <span data-text-preloader="A" class="letters-loading">A</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Page Progress - with provided path -->
+<div class="paginacontainer">
+  <div class="progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.51;"></path>
+    </svg>
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="header-area" id="header">
+    <div class="container">
+      <div class="header-elements">
+        <div class="site-logo">
+          <a href="../index.html">ZYMERA</a>
+        </div>
+        <div class="main-menu">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="property.html">Property</a></li>
+            <li><a href="blog.html" class="active">Blogs</a></li>
+            <!--<li><a href="faq.html">Pages</a></li>-->
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="btn-area">
+          <a href="Login-Register.html" class="header-btn">Login / Register <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Header -->
+<div class="mobile-header">
+  <div class="container">
+    <div class="mobile-header-elements">
+      <div class="mobile-logo">
+        <a href="../index.html">ZYMERA</a>
+      </div>
+      <div class="mobile-nav-icon">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Sidebar -->
+<div class="mobile-sidebar">
+  <div class="logosicon-area">
+    <div class="logos">ZYMERA</div>
+    <div class="menu-close">
+      <i class="fa-solid fa-xmark"></i>
+    </div>
+  </div>
+  <div class="mobile-nav">
+    <ul class="mobile-nav-list">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="property.html">Property</a></li>
+      <li><a href="blog.html">Blogs</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <!-- Login Section -->
+    <div class="mobile-login-section">
+      <button class="mobile-login-btn" onclick="handleMobileLogin(event)">
+        Login
+        <span class="login-arrow">→</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Overlay -->
+<div class="mobile-overlay"></div>
+
+<main>
+  <!-- Blog Hero -->
+  <div class="blog-hero">
+    <div class="container">
+
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>›</span>
+        <a href="blog.html">Blog</a>
+        <span>›</span>
+        <span>Blog Details</span>
+      </div>
+      <h1>Stay Informed: The Latest Trends & Insights in the Real Estate Market</h1>
+      <div class="post-meta">
+            <span class="author">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80" alt="Author">
+              By Anderson
+            </span>
+        <span>12 May 2025</span>
+        <span>5 min read</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Content -->
+  <div class="container content-container">
+    <div class="blog-content">
+      <div class="post-info">
+        <a href="#" class="property-link">
+          <i class="fa-solid fa-home"></i>
+          <span>Property</span>
+        </a>
+        <div class="author-info">
+          <i class="fa-solid fa-user"></i>
+          <span>Anderson</span>
+        </div>
+        <div class="date-info">
+          <i class="fa-solid fa-calendar"></i>
+          <span>12 May 2025</span>
+        </div>
+      </div>
+
+      <h2>Current Market Condition</h2>
+      <div class="text-content">
+        <p>
+          The real estate market is constantly evolving, influenced by a variety
+          of factors including economic conditions, demographic shifts, and
+          government policy announcements. Staying informed about the latest
+          trends and insights is crucial for making smart decisions whether you
+          are buying, selling, or investing in property. In this blog, we'll
+          explore some of the key trends shaping the real estate market today
+          and provide valuable insights to help you navigate this dynamic
+          landscape.
+        </p>
+        <p>
+          As we move through 2025, the real estate market continues to be
+          characterized by low inventory and high demand, driving up property
+          prices in many regions. Despite these challenges, interest rates
+          remain relatively low, making it an opportune time for buyers who can
+          find suitable properties. Sellers, on the other hand, are benefiting
+          from the competitive market, often receiving multiple selling homes
+          quickly.
+        </p>
+      </div>
+
+      <!-- Key Features -->
+      <h2>Key Features</h2>
+      <div class="key-features">
+        <div class="feature-left">
+          <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Luxury Home Exterior" class="feature-main-img">
+        </div>
+        <div class="feature-right">
+          <div class="feature-item">
+            <i class="fa-solid fa-location-dot feature-icon"></i>
+            <div class="feature-content">
+              <strong>Prime Location</strong>
+              <p>Situated in the vibrant neighborhood of Calistoga, this property offers easy access to San Francisco's finest dining, shopping, and entertainment.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-bed feature-icon"></i>
+            <div class="feature-content">
+              <strong>Spacious Bedrooms</strong>
+              <p>3 luxurious bedrooms with the master suite featuring a walk-in closet and private balcony offering stunning city views.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-bath feature-icon"></i>
+            <div class="feature-content">
+              <strong>Modern Bathrooms</strong>
+              <p>2.5 elegantly appointed bathrooms featuring high-end fixtures, including a spa-like master bath with soaking tub.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="key-features-bottom">
+        <div class="feature-left-bottom">
+          <div class="feature-item">
+            <i class="fa-solid fa-maximize feature-icon"></i>
+            <div class="feature-content">
+              <strong>Open Living Space</strong>
+              <p>2,350 square feet of thoughtfully designed living space with an open floor plan and large windows flooding natural light.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-utensils feature-icon"></i>
+            <div class="feature-content">
+              <strong>Gourmet Kitchen</strong>
+              <p>Chef's dream kitchen with state-of-the-art appliances, quartz countertops, and a large island for entertaining.</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-right-bottom">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Luxury Home Interior" class="feature-main-img">
+        </div>
+      </div>
+
+      <!-- Investment Opportunities -->
+      <h2>Investment Opportunities</h2>
+      <div class="investment-section">
+        <div>
+          <h3>Rental Properties:</h3>
+          <p>
+            With home prices rising, rental properties are in high demand.
+            Investing in multi-family homes or single-family rentals can provide
+            steady income and long-term appreciation.
+          </p>
+        </div>
+        <div>
+          <h3>Commercial Real Estate:</h3>
+          <p>
+            The commercial sector is evolving, with a shift towards flexible
+            workspaces and mixed-use developments. Investors should look for
+            properties that can changing business needs.
+          </p>
+        </div>
+        <div>
+          <h3>Vacation Rentals:</h3>
+          <p>
+            The popularity of short-term vacation rentals continues to grow.
+            Properties in desirable vacation destinations can offer lucrative
+            returns, especially rise of platforms like Airbnb.
+          </p>
+        </div>
+      </div>
+      <div class="placeholder-img">
+        <img src="https://images.unsplash.com/photo-1560184897-ae75f418493e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1500&q=80" alt="Investment Property">
+      </div>
+      <div class="cta-text">
+        <p>
+          Staying informed about the latest trends and insights in the real
+          estate market is essential for making informed decisions. Whether
+          you're buying, selling, or investing, understanding the current market
+          conditions and emerging opportunities is key to success in the real
+          estate landscape. At ZYMERA Real Estate Company Name], we are committed
+          to providing you with the most up-to-date information and expert
+          advice to help you achieve your real estate goals. Contact us today to
+          learn more about how we can assist you in this ever-changing market.
+        </p>
+      </div>
+
+      <!-- Sustainability Section -->
+      <h2>Sustainability & Green Homes</h2>
+      <p>
+        Environmental considerations are increasingly influencing real estate
+        decisions. Buyers are looking for energy-efficient homes with
+        sustainable features such as solar panels, high-efficiency HVAC systems,
+        and sustainable building materials. These green homes not only reduce
+        environmental impact but also offer long-term cost savings on utilities.
+      </p>
+
+      <!-- Technological Integration -->
+      <h2>Technological Integration</h2>
+      <p>
+        Technology is revolutionizing the real estate industry. From virtual
+        home tours and digital closings to smart home technology, buyers and
+        sellers are embracing digital solutions for convenience and efficiency.
+        Smart home features like automated lighting, security systems, and
+        energy management are becoming standard expectations for many buyers.
+      </p>
+
+      <!-- Quote Section -->
+      <div class="quote-section">
+        <blockquote>
+          <p>
+            "Real estate cannot be lost or stolen, nor can it be carried away.
+            Purchased with common sense, paid for in full, and managed with
+            reasonable care, it is about the safest investment in the world."
+          </p>
+          <footer>
+            <div class="user-icon">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <cite>Franklin D. Roosevelt</cite>
+          </footer>
+        </blockquote>
+      </div>
+
+      <!-- Blog Tags and Social -->
+      <div class="post-footer">
+        <div class="tags-section">
+          <span>Tags:</span>
+          <a href="#" class="tag">Properties</a>
+          <a href="#" class="tag">Home</a>
+          <a href="#" class="tag">Room</a>
+        </div>
+        <div class="social-section">
+          <span>Social:</span>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comments Section -->
+      <div class="comments-section">
+        <h3>Blog Comments (2)</h3>
+        <div class="comment">
+          <div class="comment-avatar">
+            <span>NOV</span>
+          </div>
+          <div class="comment-content">
+            <div class="comment-header">
+              <div>
+                <h4>Emily R.</h4>
+                <p class="comment-date">15 MAY 2025</p>
+              </div>
+              <button class="reply-btn">
+                <i class="fa-solid fa-reply"></i>
+                Reply
+              </button>
+            </div>
+            <p>
+              "This is such a comprehensive and insightful blog post! I've
+              been considering moving to a suburban area, and your section on
+              the urban to suburban shift really resonated with me. Thanks for
+              the valuable information!"
+            </p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="comment-avatar">
+            <span>NOV</span>
+          </div>
+          <div class="comment-content">
+            <div class="comment-header">
+              <div>
+                <h4>John D.</h4>
+                <p class="comment-date">16 MAY 2025</p>
+              </div>
+              <button class="reply-btn">
+                <i class="fa-solid fa-reply"></i>
+                Reply
+              </button>
+            </div>
+            <p>
+              "I love how you've broken down the key trends to watch. As a
+              first-time homebuyer, understanding these trends gives me more
+              confidence in my decision-making process. Great job on this
+              post!"
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reply Form -->
+      <div class="reply-form">
+        <h3>Leave a Reply</h3>
+        <p>
+          Provide clear contact information, including phone number, email, and
+          address.
+        </p>
+        <form>
+          <div class="form-row">
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+          </div>
+          <div class="form-row">
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone" required>
+          </div>
+          <input type="text" placeholder="Subject" required>
+          <textarea placeholder="Message" rows="6" required></textarea>
+          <div>
+            <button type="submit" class="submit-btn">
+              Submit Now <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Related Properties -->
+  <div class="related-properties">
+    <div class="container">
+      <h2>More Properties</h2>
+      <div class="property-grid">
+        <div class="property-card">
+          <div class="property-img">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Property">
+            <div class="date-badge">12 MAY 2025</div>
+          </div>
+          <div class="property-content">
+            <div class="property-meta">
+              <div class="meta-item">
+                <i class="fa-solid fa-home"></i>
+                <span>Property</span>
+              </div>
+              <div class="meta-item">
+                <i class="fa-solid fa-user"></i>
+                <span>Anderson</span>
+              </div>
+            </div>
+            <h3>Understanding The Current Real Estate Market Trends</h3>
+            <p>
+              The real estate market is constantly evolving. This article provides an in-depth analysis of the latest trends helping understand.
+            </p>
+            <a href="#" class="read-more">
+              Read More
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <div class="property-card">
+          <div class="property-img">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Property">
+            <div class="date-badge">08 NOVEMBER 2024</div>
+          </div>
+          <div class="property-content">
+            <div class="property-meta">
+              <div class="meta-item">
+                <i class="fa-solid fa-home"></i>
+                <span>Property</span>
+              </div>
+              <div class="meta-item">
+                <i class="fa-solid fa-user"></i>
+                <span>Anderson</span>
+              </div>
+            </div>
+            <h3>Stay Informed: The Latest Trends Insights The Real Estate Market</h3>
+            <p>
+              The real estate market is constantly evolving. This article provides an in-depth analysis of the latest trends helping understand.
+            </p>
+            <a href="#" class="read-more">
+              Read More
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <div class="property-card">
+          <div class="property-img">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Property">
+            <div class="date-badge">09 MARCH 2025</div>
+          </div>
+          <div class="property-content">
+            <div class="property-meta">
+              <div class="meta-item">
+                <i class="fa-solid fa-home"></i>
+                <span>Property</span>
+              </div>
+              <div class="meta-item">
+                <i class="fa-solid fa-user"></i>
+                <span>Anderson</span>
+              </div>
+            </div>
+            <h3>Tips For Relocating To A New City In Houston Area</h3>
+            <p>
+              Relocating to a new city involves many considerations. Here, we offer practical advice on finding the right neighborhood
+            </p>
+            <a href="#" class="read-more">
+              Read More
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-about">
+        <div class="footer-logo">ZYMERA</div>
+        <h4>Newsletter Subscription</h4>
+        <p>At Zymera, we are committed to providing exceptional service and support. Whether you are looking buy, sell, or invest in real estate, our team is here help.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter Your Email">
+          <button type="submit" class="btn-primary">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="property.html">Properties</a></li>
+          <li><a href="blog.html">Blog News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="Login-Register.html">My Account</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms & Condition</a></li>
+
+
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact Info</h3>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> <a href="#">570 White Mission Apt. Hellerborough</a></li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:(925)683-1469">(925) 683-1469</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:social@zymera.com">social@zymera.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>© Copyright 2025 Zymera. All rights reserved</p>
+      <ul>
+        <li><a href="terms.html">Terms & Condition</a> |</li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/comments.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/blogDetail.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zymera - About Us</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<!-- Preloader -->
+<div id="preloader">
+    <div class="home-icon">
+        <div class="roof"></div>
+        <div class="walls"></div>
+        <div class="door"></div>
+        <div class="windows">
+            <div class="window"></div>
+            <div class="window"></div>
+        </div>
+    </div>
+    <div id="ctn-preloader" class="ctn-preloader">
+        <div class="animation-preloader">
+            <div class="txt-loading">
+                <span data-text-preloader="Z" class="letters-loading">Z</span>
+                <span data-text-preloader="Y" class="letters-loading">Y</span>
+                <span data-text-preloader="M" class="letters-loading">M</span>
+                <span data-text-preloader="E" class="letters-loading">E</span>
+                <span data-text-preloader="R" class="letters-loading">R</span>
+                <span data-text-preloader="A" class="letters-loading">A</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Page Progress -->
+<div class="paginacontainer">
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.51;"></path>
+        </svg>
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+</div>
+
+<!-- Desktop Header -->
+<header class="header">
+    <div class="header-area" id="header">
+        <div class="container">
+            <div class="header-elements">
+                <div class="site-logo">
+                    <a href="../index.html">ZYMERA</a>
+                </div>
+                <div class="main-menu">
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html" class="active">About</a></li>
+                        <li><a href="property.html">Property</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="btn-area">
+                    <a href="Login-Register.html" class="header-btn">Login / Register <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Header -->
+<div class="mobile-header">
+    <div class="container">
+        <div class="mobile-header-elements">
+            <div class="mobile-logo">
+                <a href="../index.html">ZYMERA</a>
+            </div>
+            <div class="mobile-nav-icon">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Mobile Sidebar -->
+<div class="mobile-sidebar">
+    <div class="logosicon-area">
+        <div class="logos">ZYMERA</div>
+        <div class="menu-close">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+    </div>
+    <div class="mobile-nav">
+        <ul class="mobile-nav-list">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="property.html">Property</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <!-- Login Section -->
+        <div class="mobile-login-section">
+            <button class="mobile-login-btn" onclick="handleMobileLogin(event)">
+                Login
+                <span class="login-arrow">→</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Mobile Overlay -->
+<div class="mobile-overlay"></div>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-nav">
+            <a href="../index.html">Home</a>
+            <span class="separator">›</span>
+            <span class="active">About Us</span>
+        </div>
+        <div class="hero-content">
+            <h1>A Team Of Experts<br>Ready To Help</h1>
+        </div>
+
+        <div class="hero-images">
+            <div class="image-left">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80" alt="Luxury villa with pool">
+            </div>
+            <div class="image-right">
+                <img src="https://images.unsplash.com/photo-1582610116397-edb318620f90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Coastal modern house">
+            </div>
+        </div>
+        <br>
+    </div>
+</section>
+
+<!-- Vision & Mission Section -->
+<section class="vision-mission">
+    <div class="container">
+        <div class="content-wrapper">
+            <div class="left-content">
+                <span class="pill">• Our Story</span>
+                <h2>Our Vision & Mission</h2>
+                <p>Zymera was created with a bold idea: to transform the way people find and rent homes. What began as a small local service has evolved into a trusted online platform connecting travelers, families, and remote workers with beautiful rental homes and villas.</p>
+                <p>We believe that finding a place to stay should be easy, inspiring, and safe. That’s why we combine smart technology with human warmth — offering handpicked properties, flexible booking, and support you can count on. Whether you're staying a few nights or a few months, Zymera is here to make it feel like home.</p>
+
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon vision-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Our Vision</h3>
+                            <p>To be the most trusted name in home rentals, setting new standards of excellence</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon values-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Our Values</h3>
+                            <p>Integrity, innovation, and dedication in everything we do</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon people-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Our People</h3>
+                            <p>A diverse team of experts passionate about rental experiences</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon promise-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Our Promise</h3>
+                            <p>Exceptional service and results you can count on</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="right-content">
+                <div class="image-container top-image">
+                    <img src="../image/1.png" alt="Modern blue glass office building">
+                </div>
+                <div class="image-container bottom-image">
+                    <img src="../image/2.png" alt="Person using laptop with real estate website">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Achievements Section -->
+<section class="achievements">
+    <div class="container">
+        <h2>Our Achievements</h2>
+        <p class="section-subtitle">Trusted by thousands of renters and hosts, Zymera is proud to deliver exceptional experiences across every booking. These numbers reflect the community we’ve built and the trust we’ve earned.
+
+        </p>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-icon blue">
+                    <i class="fas fa-award"></i>
+                </div>
+                <h3 class="stat-number">15+</h3>
+                <p class="stat-title">Years of Trusted Rentals</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h3 class="stat-number">2500+</h3>
+                <p class="stat-title">Homes & Villas Listed</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3 class="stat-number">236 000+</h3>
+                <p class="stat-title">Delighted Guests</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon red">
+                    <i class="fas fa-thumbs-up"></i>
+                </div>
+                <h3 class="stat-number">98%</h3>
+                <p class="stat-title">Customer Satisfaction Rate</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section class="team">
+    <div class="container">
+        <span class="pill">Our Expert Team</span>
+        <h2>Meet the People Behind Zymera</h2>
+        <p class="section-subtitle">Our dedicated team of professionals is here to make your rental journey as smooth, enjoyable, and reliable as possible. </p>
+
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-img">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80" alt="Mike O'Keefe">
+                </div>
+                <h3>Mike O'Keefe</h3>
+                <p class="team-role">Founder & CEO</p>
+                <p class="team-desc">35+ yrs in premium rentals</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-img">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80" alt="Sarah Anderson">
+                </div>
+                <h3>Sarah Anderson</h3>
+                <p class="team-role">Guest Experience Lead</p>
+                <p class="team-desc">15+ years, Rental expert</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-img">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80" alt="David Chen">
+                </div>
+                <h3>David Chen</h3>
+                <p class="team-role">Rental Advisor</p>
+                <p class="team-desc">Home-matching pro</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-img">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80" alt="Emma Thompson">
+                </div>
+                <h3>Emma Thompson</h3>
+                <p class="team-role">Marketing Director</p>
+                <p class="team-desc">Digital rental strategist</p>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<!-- Offices Section -->
+<section class="offices">
+    <div class="container">
+        <span class="pill">Visit Our Office</span>
+        <h2>Come and Visit One Of our Offices</h2>
+
+        <div class="office-slider-wrapper">
+            <!-- Background Images Container -->
+            <div class="office-backgrounds">
+                <div class="office-bg active" style="background-image: url('../image/newyork.jpg');">
+                </div>
+                <div class="office-bg" style="background-image: url('../image/paris.jpg');">
+                </div>
+                <div class="office-bg" style="background-image: url('../image/dubai.jpg');">
+                </div>
+                <div class="office-bg" style="background-image: url('../image/seoul.jpg');">
+                </div>
+            </div>
+
+            <!-- Office Cards Container -->
+            <div class="office-cards">
+                <!-- San Francisco Office -->
+                <div class="office-card active">
+                    <h3>San Francisco, USA</h3>
+                    <p>Located in the heart of San Francisco, our office serves as a central hub for all real estate needs in the Bay Area.</p>
+
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>123 Mission Street, Point Rd, San Francisco, California (CA), 94124, USA</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <p>(925) 485-1469</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>sf@zymera.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paris Office -->
+                <div class="office-card">
+                    <h3>Paris, France</h3>
+                    <p>Located in the heart of Paris, our European office serves clients throughout the continent with premium real estate services.</p>
+
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>45 Rue de Rivoli, 75004 Paris, France</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <p>+33 1 42 71 89 55</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>paris@zymera.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dubai Office -->
+                <div class="office-card">
+                    <h3>Dubai, UAE</h3>
+                    <p>Strategically located in Dubai's business district, our Middle East office specializes in luxury properties and international investments.</p>
+
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Sheikh Zayed Road, Dubai International Financial Centre, Dubai, UAE</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <p>+971 4 123 4567</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>dubai@zymera.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seoul Office -->
+                <div class="office-card">
+                    <h3>Seoul, South Korea</h3>
+                    <p>Located in Seoul's vibrant Gangnam district, our Asian headquarters serves the rapidly growing Korean real estate market.</p>
+
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Teheran-ro 123, Gangnam-gu, Seoul 06142, South Korea</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <p>+82 2 1234 5678</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>seoul@zymera.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Dots -->
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+            <span class="dot" data-slide="3"></span>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">ZYMERA</div>
+                <h4>Newsletter Subscription</h4>
+                <p>At Zymera, we are committed to providing exceptional service and support. Whether you are looking buy, sell, or invest in real estate, our team is here help.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter Your Email">
+                    <button type="submit" class="btn-primary">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="property.html">Properties</a></li>
+                    <li><a href="blog.html">Blog News</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="Login-Register.html">My Account</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="terms.html">Terms & Condition</a></li>
+
+
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> <a href="#">570 White Mission Apt. Hellerborough</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:(925)683-1469">(925) 683-1469</a></li>
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:social@zymera.com">social@zymera.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© Copyright 2025 Zymera. All rights reserved</p>
+            <ul>
+                <li><a href="terms.html">Terms & Condition</a> |</li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/about.js"></script>
+</body>
+</html>

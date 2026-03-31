@@ -1,0 +1,123 @@
+/* Custom styles to extend Tailwind CSS */
+
+.modal-open {
+  overflow: hidden;
+}
+
+/* Date input styling */
+input[type="date"] {
+  appearance: none;
+}
+
+/* Animation for modal */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+#modal-container {
+  animation: fadeIn 0.3s ease-out;
+}
+
+#modal-container > div {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Responsive sidebar */
+@media (max-width: 768px) {
+  #sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    right: 0 !important;
+    left: auto !important;
+    height: 100vh !important;
+    z-index: 40 !important;
+  }
+}
+
+/* Desktop sidebar styles */
+@media (min-width: 769px) {
+  #sidebar {
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(0) !important;
+  }
+}
+
+/* Sidebar navigation takes up available space */
+#sidebar nav {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Ensure logout button stays at bottom */
+#sidebar .logout-container {
+  margin-top: auto;
+}
+
+/* Color overrides - Converting blue to #00CC99 */
+.text-blue-700 {
+  color: #00CC99 !important;
+}
+
+.text-blue-600 {
+  color: #00CC99 !important;
+}
+
+.text-blue-500 {
+  color: #00CC99 !important;
+}
+
+.bg-blue-600 {
+  background-color: #00CC99 !important;
+}
+
+.bg-blue-700 {
+  background-color: #00BA8A !important;
+}
+
+.bg-blue-50 {
+  background-color: rgba(0, 204, 153, 0.1) !important;
+}
+
+.hover\:bg-blue-700:hover {
+  background-color: #00BA8A !important;
+}
+
+.hover\:text-blue-500:hover {
+  color: #00CC99 !important;
+}
+
+.focus\:ring-blue-500:focus {
+  --tw-ring-color: #00CC99 !important;
+}
+
+/* Button overrides */
+button.bg-blue-600,
+.bg-blue-600 {
+  background-color: #00CC99 !important;
+}
+
+button.hover\:bg-blue-700:hover,
+.hover\:bg-blue-700:hover {
+  background-color: #00BA8A !important;
+}
+
+/* Active nav state */
+.nav-item.bg-blue-50 {
+  background-color: rgba(0, 204, 153, 0.1) !important;
+}
+
+.nav-item .text-blue-700 {
+  color: #00CC99 !important;
+}

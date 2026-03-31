@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zymera</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="../css/Login-Register-styles.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    /* Inline styles to override blue colors with #00CC99 */
+    .text-blue-600 {
+      color: #00CC99 !important;
+    }
+
+    .text-blue-500 {
+      color: #00CC99 !important;
+    }
+
+    /* Brand styling */
+    .zymera-brand,
+    h1:contains("Zymera") {
+      color: #00CC99 !important;
+    }
+
+    .bg-blue-600 {
+      background-color: #00CC99 !important;
+    }
+
+    .bg-blue-700 {
+      background-color: #00BA8A !important; /* Slightly darker for hover */
+    }
+
+    .focus\:ring-blue-500:focus {
+      --tw-ring-color: #00CC99 !important;
+    }
+
+    .hover\:bg-blue-700:hover {
+      background-color: #00BA8A !important;
+    }
+
+    .hover\:text-blue-500:hover {
+      color: #00CC99 !important;
+    }
+
+    .focus\:border-blue-500:focus {
+      border-color: #00CC99 !important;
+    }
+  </style>
+</head>
+<body>
+<div id="root"></div>
+
+<!-- Load scripts in the correct order -->
+<script src="../js/Login-Register-router.js"></script>
+<script src="../js/Login-Register-auth-layout.js"></script>
+<script src="../js/login.js"></script>
+<script src="../js/register.js"></script>
+<script src="../js/LoginRegister-app.js"></script>
+</body>
+</html>

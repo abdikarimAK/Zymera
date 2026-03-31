@@ -1,0 +1,951 @@
+/* Prevent scrolling when modal is open */
+.modal-open {
+  overflow: hidden;
+}
+
+/* Status badge styling */
+.status-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  line-height: 1;
+}
+
+.status-badge.active {
+  background-color: #D1FAE5;
+  color: #065F46;
+}
+
+.status-badge.maintenance {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.status-badge.inactive {
+  background-color: #F3F4F6;
+  color: #374151;
+}
+
+.status-badge.confirmed {
+  background-color: #DCFCE7;
+  color: #166534;
+}
+
+.status-badge.pending {
+  background-color: #FEF9C3;
+  color: #854D0E;
+}
+
+.status-badge.cancelled {
+  background-color: #FEE2E2;
+  color: #991B1B;
+}
+
+/* Calendar styles */
+.calendar-day.empty {
+  background-color: #F9FAFB;
+}
+
+.calendar-day.today {
+  background-color: rgba(0, 204, 153, 0.1);
+}
+
+.today-marker {
+  font-size: 0.6rem;
+  padding: 0 0.25rem;
+  border-radius: 0.125rem;
+}
+
+.calendar-event {
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  color: #111827;
+}
+
+.calendar-event.check-in {
+  background-color: #BBF7D0;
+}
+
+.calendar-event.check-out {
+  background-color: #BFDBFE;
+}
+
+.calendar-event.maintenance {
+  background-color: #FCD34D;
+}
+
+.calendar-event.pending {
+  background-color: #FDE68A;
+}
+
+/* Make the sidebar a flexbox container with column direction */
+#sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Make the navigation take all available space, pushing the logout to bottom */
+#sidebar nav {
+  flex: 1;
+  overflow-y: auto; /* Allow scrolling if nav items overflow */
+}
+
+/* Ensure the logout container stays at the bottom */
+#sidebar .p-4.border-t {
+  margin-top: auto;
+}
+
+/* Color overrides - Converting blue to #00CC99 */
+.text-blue-700 {
+  color: #00CC99 !important;
+}
+
+.text-blue-600 {
+  color: #00CC99 !important;
+}
+
+.text-blue-500 {
+  color: #00CC99 !important;
+}
+
+.bg-blue-600 {
+  background-color: #00CC99 !important;
+}
+
+.bg-blue-700 {
+  background-color: #00BA8A !important; /* Slightly darker for hover */
+}
+
+.bg-blue-50 {
+  background-color: rgba(0, 204, 153, 0.1) !important; /* Lighter version for backgrounds */
+}
+
+.hover\:bg-blue-700:hover {
+  background-color: #00BA8A !important;
+}
+
+.hover\:text-blue-500:hover,
+.hover\:text-blue-700:hover {
+  color: #00CC99 !important;
+}
+
+.focus\:ring-blue-500:focus {
+  --tw-ring-color: #00CC99 !important;
+}
+
+.border-blue-200 {
+  border-color: rgba(0, 204, 153, 0.2) !important;
+}
+
+/* Calendar day specific changes */
+.calendar-day-number.text-blue-600 {
+  color: #00CC99 !important;
+}
+
+.today-marker.bg-blue-600 {
+  background-color: #00CC99 !important;
+}
+
+/* Update today background in calendar */
+.bg-blue-50 {
+  background-color: rgba(0, 204, 153, 0.1) !important;
+}
+
+/* Pagination active state */
+.bg-blue-50.text-blue-600 {
+  background-color: rgba(0, 204, 153, 0.1) !important;
+  color: #00CC99 !important;
+}
+
+/* Add specificity for filter buttons */
+button.bg-blue-50.text-blue-600 {
+  background-color: rgba(0, 204, 153, 0.1) !important;
+  color: #00CC99 !important;
+}
+
+/* Zymera branding */
+h1.text-blue-700,
+h1:contains("Zymera") {
+  color: #00CC99 !important;
+}
+
+/* =================================
+   MOBILE SIDEBAR FIXES
+   ================================= */
+
+/* Mobile sidebar styling */
+@media (max-width: 768px) {
+  #sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    right: 0 !important;
+    left: auto !important;
+    height: 100vh !important;
+    z-index: 40 !important;
+    width: 16rem !important; /* 256px */
+    transform: translateX(100%) !important; /* Hidden by default */
+    transition: transform 0.3s ease-in-out !important;
+    display: flex !important; /* Override the display: none */
+    flex-direction: column !important;
+  }
+
+  /* When sidebar should be visible (remove translate-x-full class) */
+  #sidebar:not(.translate-x-full) {
+    transform: translateX(0) !important;
+  }
+
+  /* Overlay styling */
+  #sidebar-overlay {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    z-index: 30 !important;
+    transition: opacity 0.3s ease-in-out !important;
+  }
+
+  #sidebar-overlay.hidden {
+    display: none !important;
+  }
+}
+
+/* Desktop sidebar - make sure it stays visible */
+@media (min-width: 769px) {
+  #sidebar {
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: auto !important;
+    height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    transform: translateX(0) !important; /* Always visible on desktop */
+    transition: none !important;
+  }
+
+  #sidebar-overlay {
+    display: none !important; /* Never show overlay on desktop */
+  }
+}
+
+/* =================================
+   RESPONSIVE DESIGN IMPROVEMENTS
+   ================================= */
+
+/* Base responsive utilities */
+@media (max-width: 480px) {
+  /* Extra small phones */
+  .text-2xl { font-size: 1.25rem !important; }
+  .text-xl { font-size: 1.125rem !important; }
+  .text-lg { font-size: 1rem !important; }
+
+  .p-6 { padding: 1rem !important; }
+  .p-4 { padding: 0.75rem !important; }
+  .px-6 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  .py-6 { padding-top: 1rem !important; padding-bottom: 1rem !important; }
+}
+
+/* Mobile first - phones (320px - 768px) */
+@media (max-width: 768px) {
+
+  /* Main container adjustments */
+  .flex.h-screen {
+    flex-direction: column;
+  }
+
+  /* Mobile header improvements */
+  .md\:hidden {
+    padding: 0.75rem 1rem !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Main content area mobile adjustments */
+  #main-content {
+    padding: 1rem !important;
+    overflow-x: hidden;
+  }
+
+  /* Grid responsive adjustments */
+  .grid-cols-1.md\:grid-cols-2.lg\:grid-cols-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.75rem !important;
+  }
+
+  .grid-cols-1.lg\:grid-cols-2 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .grid-cols-1.lg\:grid-cols-3 {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Stats cards mobile optimization */
+  .bg-white.rounded-xl.p-6.shadow-sm {
+    padding: 1rem !important;
+    border-radius: 0.5rem !important;
+  }
+
+  /* Property cards mobile layout */
+  .property-card .flex.flex-col.md\:flex-row {
+    flex-direction: column !important;
+  }
+
+  .property-card .md\:w-64 {
+    width: 100% !important;
+    height: 200px !important;
+  }
+
+  /* Button adjustments for mobile */
+  .flex.justify-between.items-center {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 1rem !important;
+  }
+
+  .flex.space-x-3 {
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    gap: 0.5rem !important;
+  }
+
+  .flex.space-x-3 > * {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  /* Table responsive - horizontal scroll */
+  .overflow-x-auto {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  table {
+    min-width: 600px !important;
+  }
+
+  /* Modal improvements for mobile */
+  .modal-container .max-w-2xl,
+  .modal-container .max-w-lg,
+  .modal-container .max-w-sm {
+    max-width: calc(100vw - 2rem) !important;
+    margin: 1rem !important;
+  }
+
+  /* Calendar mobile adjustments */
+  .calendar-days {
+    font-size: 0.75rem !important;
+  }
+
+  .calendar-day {
+    min-height: 80px !important;
+    padding: 0.25rem !important;
+  }
+
+  .calendar-event {
+    font-size: 0.65rem !important;
+    padding: 0.1rem 0.2rem !important;
+    margin-bottom: 0.1rem !important;
+  }
+
+  /* Settings page mobile */
+  .max-w-4xl {
+    max-width: 100% !important;
+  }
+
+  .grid-cols-1.md\:grid-cols-2 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .grid-cols-1.md\:grid-cols-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /* Profile section mobile */
+  .bg-gradient-to-r .flex.flex-col.md\:flex-row {
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+
+  .bg-gradient-to-r .text-center.md\:text-left {
+    text-align: center !important;
+  }
+
+  /* Form improvements for mobile */
+  .grid.grid-cols-1.md\:grid-cols-2.gap-6 {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  .grid.grid-cols-1.md\:grid-cols-3.gap-4 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .grid.grid-cols-2.md\:grid-cols-3.gap-3 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /* Button stacking on mobile */
+  .flex.flex-col.sm\:flex-row {
+    flex-direction: column !important;
+  }
+
+  .flex.justify-end.space-x-3 {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+  }
+
+  .flex.justify-end.space-x-3 > * {
+    margin-left: 0 !important;
+  }
+
+  /* Chart containers mobile */
+  .chart-container {
+    height: 200px !important;
+  }
+
+  /* Search input mobile */
+  .relative input[type="text"] {
+    font-size: 16px !important; /* Prevent zoom on iOS */
+  }
+
+  /* Touch targets for mobile */
+  button, .nav-item, a {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+  /* Larger click areas for mobile */
+  .nav-item {
+    padding: 0.75rem 1rem !important;
+  }
+}
+
+/* Tablet portrait (768px - 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  /* Sidebar adjustments for tablet */
+  #sidebar {
+    width: 200px !important;
+  }
+
+  /* Grid adjustments for tablet */
+  .grid-cols-1.md\:grid-cols-2.lg\:grid-cols-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .grid-cols-1.lg\:grid-cols-3 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /* Property card adjustments */
+  .property-card .md\:w-64 {
+    width: 200px !important;
+  }
+
+  /* Modal adjustments for tablet */
+  .modal-container .max-w-2xl {
+    max-width: 90vw !important;
+  }
+}
+
+/* Large tablets and small laptops (1024px - 1280px) */
+@media (min-width: 1024px) and (max-width: 1280px) {
+
+  /* Sidebar standard width */
+  #sidebar {
+    width: 240px !important;
+  }
+
+  /* Content area adjustments */
+  #main-content {
+    padding: 1.5rem !important;
+  }
+}
+
+/* Large screens (1280px+) */
+@media (min-width: 1280px) {
+
+  /* Wider sidebar for large screens */
+  #sidebar {
+    width: 280px !important;
+  }
+
+  /* More padding for large screens */
+  #main-content {
+    padding: 2rem !important;
+  }
+
+  /* Larger containers for better use of space */
+  .max-w-4xl {
+    max-width: 80rem !important;
+  }
+}
+
+/* Print styles */
+@media print {
+  #sidebar,
+  .md\:hidden,
+  button,
+  .modal-container {
+    display: none !important;
+  }
+
+  #main-content {
+    padding: 0 !important;
+  }
+
+  .bg-white {
+    box-shadow: none !important;
+    border: 1px solid #e5e7eb !important;
+  }
+}
+
+/* Landscape phone adjustments */
+@media (max-width: 768px) and (orientation: landscape) {
+  .calendar-day {
+    min-height: 60px !important;
+  }
+
+  .chart-container {
+    height: 180px !important;
+  }
+
+  /* Reduce header height in landscape */
+  .md\:hidden {
+    padding: 0.5rem 1rem !important;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Sharper borders and shadows for retina displays */
+  .shadow-sm {
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.08) !important;
+  }
+
+  .border {
+    border-width: 0.5px !important;
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus improvements for keyboard navigation */
+button:focus,
+input:focus,
+select:focus,
+.nav-item:focus {
+  outline: 2px solid #00CC99 !important;
+  outline-offset: 2px !important;
+}
+
+/* Ensure text remains readable at all sizes */
+@media (max-width: 480px) {
+  .text-xs { font-size: 0.75rem !important; }
+  .text-sm { font-size: 0.875rem !important; }
+
+  /* Minimum touch target sizes */
+  .status-badge {
+    min-height: 24px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+}
+
+/* Mobile header positioning fix */
+.md\:hidden {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+}
+
+.md\:hidden h1 {
+  margin: 0 !important;
+  flex-shrink: 0 !important;
+}
+
+.md\:hidden button {
+  margin-left: auto !important;
+  flex-shrink: 0 !important;
+}
+
+/* Ensure hamburger button is properly positioned */
+#mobile-menu-toggle {
+  position: relative !important;
+  right: 0 !important;
+  z-index: 35 !important;
+}
+
+/* Hide mobile header on desktop */
+@media (min-width: 769px) {
+  .md\:hidden {
+    display: none !important;
+  }
+}
+
+/* Sidebar left alignment */
+.nav-item,
+#logout-btn {
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+
+.nav-item span,
+#logout-btn span {
+  text-align: left !important;
+  flex: 1 !important;
+}
+
+.nav-item i,
+#logout-btn i {
+  flex-shrink: 0 !important;
+  width: 20px !important;
+  height: 20px !important;
+}
+
+/* Ensure icons and text are properly spaced */
+.nav-item .space-x-3,
+#logout-btn .space-x-3 {
+  gap: 0.75rem !important;
+}
+
+.nav-item .space-x-3 > *,
+#logout-btn .space-x-3 > * {
+  margin-left: 0 !important;
+}
+
+.nav-item .space-x-3 > * + *,
+#logout-btn .space-x-3 > * + * {
+  margin-left: 0.75rem !important;
+}
+
+
+/* Force horizontal layout - override any stacking */
+.md\:hidden {
+  display: block !important;
+  height: auto !important;
+}
+
+.md\:hidden .flex {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  height: 100% !important;
+  min-height: 48px !important;
+}
+
+.md\:hidden h1 {
+  flex-shrink: 0 !important;
+  margin: 0 !important;
+  display: inline-block !important;
+}
+
+.md\:hidden .flex-grow {
+  flex-grow: 1 !important;
+  flex-shrink: 1 !important;
+  min-width: 0 !important;
+}
+
+.md\:hidden button {
+  flex-shrink: 0 !important;
+  margin-left: auto !important;
+  display: inline-block !important;
+}
+
+/* Prevent any vertical stacking */
+.md\:hidden * {
+  vertical-align: middle !important;
+}
+
+/* Hide mobile header and hamburger menu on desktop */
+@media (min-width: 768px) {
+  .md\:hidden {
+    display: none !important;
+  }
+
+  #mobile-menu-toggle {
+    display: none !important;
+  }
+
+  /* Ensure sidebar is always visible on desktop */
+  #sidebar {
+    display: flex !important;
+    position: sticky !important;
+    transform: translateX(0) !important;
+  }
+
+  /* Hide overlay on desktop */
+  #sidebar-overlay {
+    display: none !important;
+  }
+}
+
+/* Show mobile header only on small screens */
+@media (max-width: 767px) {
+  .md\:hidden {
+    display: block !important;
+  }
+
+  #mobile-menu-toggle {
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 763px) {
+  #main-content {
+    margin-top: 80px; /* Adjust the value as needed */
+  }
+}
+
+/*Reponsive*/
+/* Booking Status Chart Responsive */
+@media (max-width: 768px) {
+  .booking-status-container {
+    height: 180px !important;
+  }
+
+  .booking-status-container canvas {
+    max-height: 150px !important;
+  }
+
+  /* Legend responsive layout */
+  .booking-legend {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+  }
+
+  .booking-legend > div {
+    justify-content: flex-start !important;
+  }
+}
+
+/* Upcoming Bookings Table Responsive */
+@media (max-width: 768px) {
+  .bookings-table-container {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .bookings-table {
+    min-width: 700px !important;
+    font-size: 0.75rem !important;
+  }
+
+  .bookings-table th,
+  .bookings-table td {
+    padding: 0.5rem 0.25rem !important;
+    white-space: nowrap !important;
+  }
+
+  .bookings-table th {
+    font-size: 0.7rem !important;
+  }
+}
+
+/* Grid layout adjustments */
+@media (max-width: 768px) {
+  .dashboard-bottom-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+}
+
+/* Mobile Dashboard Specific Fixes */
+@media (max-width: 768px) {
+
+  /* Force proper mobile grid layout */
+  .grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-4 {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0.75rem !important;
+  }
+
+  /* Dashboard bottom grid - force single column on mobile */
+  .dashboard-bottom-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  /* Booking Status Chart Mobile Optimization */
+  .booking-status-container {
+    height: 150px !important;
+    padding: 0.5rem !important;
+  }
+
+  .booking-status-container canvas {
+    max-height: 120px !important;
+    max-width: 120px !important;
+  }
+
+  /* Booking legend - stack vertically on very small screens */
+  .booking-legend {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+    align-items: flex-start !important;
+  }
+
+  /* Table responsive improvements */
+  .bookings-table-container {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    max-width: calc(100vw - 2rem) !important;
+  }
+
+  .bookings-table {
+    min-width: 500px !important;
+    font-size: 0.75rem !important;
+  }
+
+  .bookings-table th,
+  .bookings-table td {
+    padding: 0.5rem 0.25rem !important;
+    white-space: nowrap !important;
+    font-size: 0.7rem !important;
+  }
+
+  /* Simplify table headers for mobile */
+  .bookings-table th:nth-child(3) {
+    min-width: 80px !important;
+  }
+
+  .bookings-table td:nth-child(3) {
+    font-size: 0.65rem !important;
+  }
+
+  /* Chart containers mobile */
+  .chart-container {
+    height: 180px !important;
+    padding: 0.5rem !important;
+  }
+
+  /* Stats cards mobile optimization */
+  .bg-white.rounded-xl.p-6.shadow-sm {
+    padding: 0.75rem !important;
+    border-radius: 0.5rem !important;
+  }
+
+  .bg-white.rounded-xl.p-6.shadow-sm .text-2xl {
+    font-size: 1.25rem !important;
+  }
+
+  .bg-white.rounded-xl.p-6.shadow-sm .text-sm {
+    font-size: 0.75rem !important;
+  }
+
+  /* Main content padding adjustment */
+  #main-content {
+    padding: 0.75rem !important;
+    margin-top: 4rem !important;
+  }
+
+  /* Ensure no horizontal overflow */
+  .space-y-6 > * {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+  }
+
+  /* Force proper spacing */
+  .space-y-6 {
+    gap: 1rem !important;
+  }
+
+  /* Button adjustments */
+  .flex.space-x-2 button {
+    padding: 0.25rem 0.5rem !important;
+    font-size: 0.7rem !important;
+  }
+}
+
+/* Extra small screens (iPhone SE, etc.) */
+@media (max-width: 375px) {
+
+  /* Even smaller stats grid for tiny screens */
+  .grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-4 {
+    grid-template-columns: 1fr !important;
+    gap: 0.5rem !important;
+  }
+
+  /* Reduce chart size further */
+  .chart-container {
+    height: 150px !important;
+  }
+
+  .booking-status-container {
+    height: 120px !important;
+  }
+
+  .booking-status-container canvas {
+    max-height: 100px !important;
+    max-width: 100px !important;
+  }
+
+  /* Tighter padding */
+  #main-content {
+    padding: 0.5rem !important;
+  }
+
+  .bg-white.rounded-xl.p-6.shadow-sm {
+    padding: 0.5rem !important;
+  }
+
+  /* Smaller table */
+  .bookings-table {
+    min-width: 450px !important;
+    font-size: 0.7rem !important;
+  }
+
+  .bookings-table th,
+  .bookings-table td {
+    padding: 0.25rem 0.125rem !important;
+    font-size: 0.65rem !important;
+  }
+}
+
+/* Landscape phone adjustments */
+@media (max-width: 768px) and (orientation: landscape) {
+
+  /* Use horizontal space better in landscape */
+  .dashboard-bottom-grid {
+    grid-template-columns: 1fr 2fr !important;
+  }
+
+  .grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-4 {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 0.5rem !important;
+  }
+
+  .chart-container {
+    height: 140px !important;
+  }
+
+  .booking-status-container {
+    height: 140px !important;
+  }
+}
+
+/* Ensure proper responsive behavior */
+* {
+  box-sizing: border-box !important;
+}
+
+body {
+  overflow-x: hidden !important;
+}
+
+.overflow-x-auto {
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+}

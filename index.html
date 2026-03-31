@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zymera - Find Your Perfect Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<!-- Preloader -->
+<div id="preloader">
+    <div class="home-icon">
+        <div class="roof"></div>
+        <div class="walls"></div>
+        <div class="door"></div>
+        <div class="windows">
+            <div class="window"></div>
+            <div class="window"></div>
+        </div>
+    </div>
+    <div id="ctn-preloader" class="ctn-preloader">
+        <div class="animation-preloader">
+            <div class="txt-loading">
+                <span data-text-preloader="Z" class="letters-loading">Z</span>
+                <span data-text-preloader="Y" class="letters-loading">Y</span>
+                <span data-text-preloader="M" class="letters-loading">M</span>
+                <span data-text-preloader="E" class="letters-loading">E</span>
+                <span data-text-preloader="R" class="letters-loading">R</span>
+                <span data-text-preloader="A" class="letters-loading">A</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="paginacontainer">
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+        </svg>
+
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="header-area" id="header">
+        <div class="container">
+            <div class="header-elements">
+                <div class="site-logo">
+                    <a href="index.html">ZYMERA</a>
+                </div>
+                <div class="main-menu">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="html/about.html">About</a></li>
+                        <li><a href="html/property.html">Property</a></li>
+                        <li><a href="html/blog.html">Blogs</a></li>
+                        <!--<li><a href="faq.html">Pages</a></li>-->
+                        <li><a href="html/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="btn-area">
+                    <a href="./html/Login-Register.html" class="header-btn">Login / Register <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Header -->
+<div class="mobile-header">
+    <div class="container">
+        <div class="mobile-header-elements">
+            <div class="mobile-logo">
+                <a href="index.html">ZYMERA</a>
+            </div>
+            <div class="mobile-nav-icon">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mobile-sidebar">
+    <div class="logosicon-area">
+        <div class="logos">ZYMERA</div>
+        <div class="menu-close">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+    </div>
+    <div class="mobile-nav">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="html/about.html">About</a></li>
+            <li><a href="html/property.html">Property</a></li>
+            <li><a href="html/blog.html">Blogs</a></li>
+            <li><a href="html/contact.html">Contact Us</a></li>
+        </ul>
+
+        <div class="mobile-login-section">
+            <button class="mobile-login-btn" onclick="handleMobileLogin(event)">
+                Login
+                <span class="login-arrow">→</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Mobile Overlay -->
+<div class="mobile-overlay"></div>
+
+<!-- Hero Section -->
+<div class="hero-section">
+    <div class="container">
+        <div class="hero-layout">
+            <div class="hero-left">
+                <div class="hero-content">
+                    <div class="star star1"></div>
+                    <div class="star star2"></div>
+                    <h1>Find your perfect Home <br> <span>Away from Home</span></h1>
+                </div>
+
+                <div class="hero-description">
+                    <div class="star star3"></div>
+                    <p>Discover a wide range of exclusive properties tailored to your unique lifestyle and preferences. Whether you're looking for a cozy apartment in the heart of the city or a spacious villa with breathtaking views, we have the perfect home waiting for you.</p>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="./html/property.html" class="btn-primary">View Properties</a>
+                </div>
+
+                <div class="hero-badge">
+                    <span class="badge-icon"><i class="fa-solid fa-home"></i></span>
+                    <span class="badge-text">100+ New Homes Ready</span>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="header-image">
+                    <div class="img-container">
+                        <img src="image/ai.png" alt="Luxury Home">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-row">
+            <div class="stat-item">
+                <h2><span class="counter">5.0</span></h2>
+                <p>Home Rating Stars</p>
+            </div>
+            <div class="stat-item">
+                <h2><span class="counter">89</span>k+</h2>
+                <p>Asset Management</p>
+            </div>
+            <div class="stat-item">
+                <h2>$<span class="counter">40</span>M+</h2>
+                <p>Total Asset Sold</p>
+            </div>
+            <div class="stat-item">
+                <h2><span class="counter">12</span>K+</h2>
+                <p>Satisfied Customers</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- About Section  -->
+<section class="about-section">
+    <div class="container">
+        <div class="about-layout">
+
+            <div class="about-images-container">
+
+                <div class="about-img mediterranean-house">
+                    <img src="image/ai3.png" alt="Mediterranean Style House">
+                </div>
+
+                <div class="about-img mansion-emblem">
+                    <img src="image/ai12.png" alt="Mansion with Emblem">
+                </div>
+
+                <div class="about-img garden-entrance">
+                    <img src="image/ai14.png" alt="Garden Entrance">
+                </div>
+            </div>
+
+            <div class="about-content-container">
+                <div class="about-content">
+                    <div class="content-header">
+                        <div class="content-icon">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <div class="content-label">About Zymera Rentals</div>
+                    </div>
+
+                    <h2>Exceptional Homes, Seamless Rentals</h2>
+
+                    <p>Welcome to Zymera, where our passion for premium rental properties and dedication to client satisfaction come together to deliver a seamless and personalized renting experience. Since our founding in 2015, we’ve grown from a small team of property enthusiasts into a leading agency specializing in exclusive houses and villas for rent. Whether you're searching for a cozy home or a luxurious villa, our experienced professionals are here to guide you through every step of the rental journey.</p>
+
+                    <a href="./html/about.html" class="discover-btn">Discover More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Listings -->
+<section class="featured-section">
+    <div class="container">
+        <div class="section-header">
+            <h5><i class="fa-solid fa-building"></i> Featured Listing</h5>
+            <h2>Our Features Listing</h2>
+        </div>
+
+        <div class="property-carousel-container">
+            <div class="property-carousel" id="propertyCarousel">
+                <!-- Slide 1 -->
+                <div class="property-slide">
+                    <div class="property-card">
+                        <div class="property-img">
+                            <img src="image/ai11.png" alt="Villa With Panoramic View">
+
+                        </div>
+                        <div class="property-content">
+                            <h3><a href="./html/propertyDetail.html">Palestinian Heritage Home</a></h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> Al-Manara Square 00970, Palestine</p>
+                            <ul class="property-details">
+                                <li><i class="fa-solid fa-vector-square"></i> 1350 sqft</li>
+                                <li><i class="fa-solid fa-bed"></i> 3 Beds</li>
+                                <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+                            </ul>
+                            <div class="property-price">
+                                <h3>$850/ <span>month</span></h3>
+                                <a href="#" class="like-btn"><i class="fa-regular fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="property-card">
+                        <div class="property-img">
+                            <img src="image/ai15.png" alt="Sunset Haven Estate">
+
+                        </div>
+                        <div class="property-content">
+                            <h3><a href="./html/propertyDetail.html">Sunset Haven Estate</a></h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> 799 Loma Lodge, Quigleystad</p>
+                            <ul class="property-details">
+                                <li><i class="fa-solid fa-vector-square"></i> 1250 sqft</li>
+                                <li><i class="fa-solid fa-bed"></i> 4 Beds</li>
+                                <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+                            </ul>
+                            <div class="property-price">
+                                <h3>$750</h3>
+                                <a href="#" class="like-btn"><i class="fa-regular fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="property-card">
+                        <div class="property-img">
+                            <img src="image/ai13.png" alt="Willow Brook Residence">
+
+                        </div>
+                        <div class="property-content">
+                            <h3><a href="./html/propertyDetail.html">Willow Brook Residence</a></h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> 1722 Pollich Heights, Kamronview</p>
+                            <ul class="property-details">
+                                <li><i class="fa-solid fa-vector-square"></i> 2000 sqft</li>
+                                <li><i class="fa-solid fa-bed"></i> 4 Beds</li>
+                                <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+                            </ul>
+                            <div class="property-price">
+                                <h3>$950/ <span>month</span></h3>
+                                <a href="#" class="like-btn"><i class="fa-regular fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="property-slide">
+                    <div class="property-card">
+                        <div class="property-img">
+                            <img src="./image/4.png" alt="Ocean View Penthouse">
+
+                        </div>
+                        <div class="property-content">
+                            <h3><a href="./html/propertyDetail.html">Ocean View Penthouse</a></h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> 456 Seaside Boulevard, Miami</p>
+                            <ul class="property-details">
+                                <li><i class="fa-solid fa-vector-square"></i> 2500 sqft</li>
+                                <li><i class="fa-solid fa-bed"></i> 3 Beds</li>
+                                <li><i class="fa-solid fa-bath"></i> 3 Baths</li>
+                            </ul>
+                            <div class="property-price">
+                                <h3>$1,200</h3>
+                                <a href="#" class="like-btn"><i class="fa-regular fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="property-card">
+                        <div class="property-img">
+                            <img src="image/5.png" alt="Garden Valley Cottage">
+
+                        </div>
+                        <div class="property-content">
+                            <h3><a href="./html/propertyDetail.html">Garden Valley Cottage</a></h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> 789 Maple Street, Portland</p>
+                            <ul class="property-details">
+                                <li><i class="fa-solid fa-vector-square"></i> 1100 sqft</li>
+                                <li><i class="fa-solid fa-bed"></i> 2 Beds</li>
+                                <li><i class="fa-solid fa-bath"></i> 1 Bath</li>
+                            </ul>
+                            <div class="property-price">
+                                <h3>$650/ <span>month</span></h3>
+                                <a href="#" class="like-btn"><i class="fa-regular fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="property-card">
+                        <div class="property-img">
+                            <img src="image/6.png" alt="Metropolitan Loft">
+
+                        </div>
+                        <div class="property-content">
+                            <h3><a href="./html/propertyDetail.html">Metropolitan Loft</a></h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> 321 Downtown Ave, Chicago</p>
+                            <ul class="property-details">
+                                <li><i class="fa-solid fa-vector-square"></i> 1800 sqft</li>
+                                <li><i class="fa-solid fa-bed"></i> 2 Beds</li>
+                                <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+                            </ul>
+                            <div class="property-price">
+                                <h3>$890</h3>
+                                <a href="#" class="like-btn"><i class="fa-regular fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="property-slide">
+                    <div class="property-card">
+                        <div class="property-img">
+                            <img src="image/ai6.png" alt="Riverside Manor">
+
+                        </div>
+                        <div class="property-content">
+                            <h3><a href="./html/propertyDetail.html">Riverside Manor</a></h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> 654 River Road, Austin</p>
+                            <ul class="property-details">
+                                <li><i class="fa-solid fa-vector-square"></i> 3200 sqft</li>
+                                <li><i class="fa-solid fa-bed"></i> 5 Beds</li>
+                                <li><i class="fa-solid fa-bath"></i> 4 Baths</li>
+                            </ul>
+                            <div class="property-price">
+                                <h3>$1,450/ <span>month</span></h3>
+                                <a href="#" class="like-btn"><i class="fa-regular fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="property-card">
+                        <div class="property-img">
+                            <img src="image/ai12.png" alt="Urban Studio Apartment">
+
+                        </div>
+                        <div class="property-content">
+                            <h3><a href="./html/propertyDetail.html">Urban Studio Apartment</a></h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> 987 City Center, San Francisco</p>
+                            <ul class="property-details">
+                                <li><i class="fa-solid fa-vector-square"></i> 580 sqft</li>
+                                <li><i class="fa-solid fa-bed"></i> 1 Bed</li>
+                                <li><i class="fa-solid fa-bath"></i> 1 Bath</li>
+                            </ul>
+                            <div class="property-price">
+                                <h3>$1,200/ <span>month</span></h3>
+                                <a href="#" class="like-btn"><i class="fa-regular fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="property-card">
+                        <div class="property-img">
+                            <img src="image/ai14.png" alt="Luxury Family Estate">
+
+                        </div>
+                        <div class="property-content">
+                            <h3><a href="./html/propertyDetail.html">Luxury Family Estate</a></h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> 147 Estate Drive, Beverly Hills</p>
+                            <ul class="property-details">
+                                <li><i class="fa-solid fa-vector-square"></i> 4500 sqft</li>
+                                <li><i class="fa-solid fa-bed"></i> 6 Beds</li>
+                                <li><i class="fa-solid fa-bath"></i> 5 Baths</li>
+                            </ul>
+                            <div class="property-price">
+                                <h3>$2,850</h3>
+                                <a href="#" class="like-btn"><i class="fa-regular fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Auto-scroll Progress Bar -->
+            <div class="auto-progress" id="autoProgress"></div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="carousel-nav">
+            <button class="carousel-arrow" id="prevBtn">
+                <i class="fa-solid fa-arrow-left"></i>
+            </button>
+
+            <div class="carousel-dots" id="carouselDots">
+                <span class="carousel-dot active" data-slide="0"></span>
+                <span class="carousel-dot" data-slide="1"></span>
+                <span class="carousel-dot" data-slide="2"></span>
+            </div>
+
+            <button class="carousel-arrow" id="nextBtn">
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonial Section -->
+<section class="testimonial-section">
+    <div class="container">
+        <div class="section-header">
+            <h5><i class="fa-solid fa-building"></i> Testimonials</h5>
+            <h2>Real Stories from Happy Homeowners</h2>
+        </div>
+
+        <div class="testimonial-slider-container">
+            <!-- First Testimonial -->
+            <div class="testimonial-slide active">
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <div class="testimonial-image">
+                            <img src="image/ai9.png" alt="Mediterranean House">
+                        </div>
+                    </div>
+                    <div class="testimonial-content-container">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            <h3>Seamless Booking, Incredible Stay</h3>
+                            <p>"Zymera made our vacation rental experience completely hassle-free. We found a stunning villa in just minutes and booked it online with no issues. The host was welcoming, the space was spotless, and everything looked just like the photos."</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="image/persons/pers1.png" alt="James Emily">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Anna & Tobias </h4>
+                                    <p>Vacation Renters</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second Testimonial -->
+            <div class="testimonial-slide">
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <div class="testimonial-image">
+                            <img src="image/ai7.png" alt="Luxury Garden">
+                        </div>
+                    </div>
+                    <div class="testimonial-content-container">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            <h3>Felt Like Home Away From Home</h3>
+                            <p>"We needed a longer-term rental while relocating, and Zymera delivered. The house was cozy, fully furnished, and in a quiet neighborhood. It didn’t just feel like a rental—it felt like home. The whole process was smooth and reassuring."</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="image/persons/pers3.png" alt="Sarah Johnson">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Øyvind K.</h4>
+                                    <p>Relocation Renter</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Third Testimonial -->
+            <div class="testimonial-slide">
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <div class="testimonial-image">
+                            <img src="image/ai8.png" alt="Luxury Interior">
+                        </div>
+                    </div>
+                    <div class="testimonial-content-container">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            <h3>Perfect for Group Travel</h3>
+                            <p>"Our friends' trip to Palestine couldn’t have gone better, thanks to Zymera. We found a beautiful villa with plenty of space for everyone and a pool to enjoy in the evenings. The online booking system was fast, secure, and easy to use."</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="image/persons/pers4.png" alt="Robert & Mary Davis">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Fatima & Friendss</h4>
+                                    <p>Group Travelers</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fourth Testimonial -->
+            <div class="testimonial-slide">
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <div class="testimonial-image">
+                            <img src="image/ai10.png" alt="Modern Villa">
+                        </div>
+                    </div>
+                    <div class="testimonial-content-container">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            <h3>Trustworthy, Efficient, and Friendly</h3>
+                            <p>"What stood out about Zymera was the professionalism. Every detail—from check-in to communication—was handled quickly and clearly. It’s rare to find rental platforms that combine technology with real human warmth, but Zymera nails it."</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="image/persons/pers2.png" alt="Michael Rodriguez">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Thomas J.</h4>
+                                    <p>Solo Traveler</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Dots Container -->
+            <div class="testimonial-dots-container">
+                <div class="testimonial-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+
+            <!-- Navigation Arrows -->
+            <div class="testimonial-arrows">
+                <button class="arrow prev-arrow"><i class="fa-solid fa-arrow-left"></i></button>
+                <button class="arrow next-arrow"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Blog Section -->
+<section class="blog-section">
+    <div class="container">
+        <div class="section-header">
+            <h5><i class="fa-solid fa-building"></i> Our Blog</h5>
+            <h2>Our Latest Blog & News</h2>
+        </div>
+
+        <div class="blog-container">
+            <div class="blog-card">
+                <div class="blog-img">
+                    <img src="image/blog1.png" alt="Blog">
+                    <div class="blog-date">12 May 2025</div>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-tags">
+                        <a href="#"><span>#</span>Property</a>
+                        <a href="#"><i class="fa-solid fa-user"></i> Anderson</a>
+                    </div>
+                    <h3><a href="./html/blogDetail.html">Beyond Borders: Essential Travel Insights And Recovery Trends For Explorers In The Post-Pandemic Landscape</a></h3>
+                    <a href="./html/blogDetail.html" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-img">
+                    <img src="image/blog2.png" alt="Blog">
+                    <div class="blog-date">10 May 2025</div>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-tags">
+                        <a ><span>#</span>Property</a>
+                        <a ><i class="fa-solid fa-user"></i> Jhon Doe</a>
+                    </div>
+                    <h3><a href="./html/blogDetail.html">Middle Kingdom Marvels: Unveiling China's Hidden Treasures From Ancient Villages To Skyscrapers</a></h3>
+                    <a href="./html/blogDetail.html" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">ZYMERA</div>
+                <h4>Newsletter Subscription</h4>
+                <p>At Zymera, we are committed to providing exceptional service and support. Whether you are looking buy, sell, or invest in real estate, our team is here help.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter Your Email">
+                    <button type="submit" class="btn-primary">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="html/about.html">About Us</a></li>
+                    <li><a href="html/property.html">Properties</a></li>
+
+                    <li><a href="html/blog.html">Blog News</a></li>
+                    <li><a href="html/contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="./html/Login-Register.html">My Account</a></li>
+                    <li><a href="./html/privacy.html">Privacy</a></li>
+                    <li><a href="./html/terms.html">Terms & Condition</a></li>
+
+
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> <a href="#">570 White Mission Apt. Hellerborough</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:(925)683-1469">(925) 683-1469</a></li>
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:social@zymera.com">social@zymera.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© Copyright 2025 Zymera. All rights reserved</p>
+            <ul>
+                <li><a href="./html/terms.html">Terms & Condition</a> |</li>
+                <li><a href="./html/privacy.html">Privacy</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
